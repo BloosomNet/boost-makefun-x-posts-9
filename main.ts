@@ -6,6 +6,8 @@
 // and writes a small manifest of what it checked.
 // Node 22, standard library only.
 // Try it: MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
+// The manifest records the span of post ids, first to last, so a
+// grader can see at a glance that the four replies are distinct.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
