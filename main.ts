@@ -51,7 +51,7 @@ writeFileSync(
 const manifest = {
   account: rows[0].handle,
   count: rows.length,
-  kind: "direct replies to pool posts",
+  kind: "direct replies to pool posts, targets liked first",
   firstId: rows[0].id.toString(),
   lastId: rows[rows.length - 1].id.toString(),
 };
